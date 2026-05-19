@@ -1,0 +1,23 @@
+{
+  "avatar_id": "person_001",
+  "version": "v1",
+  "region_schema": {
+    "0": "unknown",
+    "1": "face_surface",
+    "2": "upper_lip",
+    "3": "lower_lip",
+    "4": "inner_mouth",
+    "5": "teeth_upper",
+    "6": "teeth_lower",
+    "7": "tongue",
+    "8": "eyes",
+    "9": "brows",
+    "10": "hair",
+    "11": "neck",
+    "12": "torso",
+    "13": "background"
+  },
+  "gaussian_order_hash": "to_be_filled_after_export",
+  "gaussian_to_region": [],
+  "notes": "Initial frame-level schema placeholder. Gaussian-to-region mapping requires a trained/exported Gaussian asset and projection-based assignment."
+}

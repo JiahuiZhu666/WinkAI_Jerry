@@ -1,0 +1,2 @@
+ d986da0d4cf2dfeb43b9a379b6e9fa0a7f3f7eea submodules/diff-gaussian-rasterization (d986da0)
+ f155ec04131cb579f53443a06879d37115f4612f submodules/simple-knn (f155ec0)

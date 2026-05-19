@@ -1,0 +1,10 @@
+{
+  "avatar_id": "person_001",
+  "version": "v1",
+  "source_project": "person_001_tg_baseline",
+  "fps": 25,
+  "resolution": [512, 512],
+  "renderer": "TalkingGaussian official renderer",
+  "entrypoint_eval": "python synthesize_fuse.py -S data/person_001 -M output/person_001_tg_baseline --eval",
+  "entrypoint_audio": "python synthesize_fuse.py -S data/person_001 -M output/person_001_tg_baseline --use_train --audio <audio_feature.npy>"
+}

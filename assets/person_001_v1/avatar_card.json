@@ -1,0 +1,8 @@
+{
+  "avatar_id": "person_001",
+  "version": "v1",
+  "method": "TalkingGaussian baseline",
+  "official_commit": "9bd34f732e30cd94c0a9a087a125d2dda228e258",
+  "training_video": "data/person_001/person_001.mp4",
+  "status": "asset export pending successful preprocessing and training"
+}

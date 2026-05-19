@@ -1,0 +1,32 @@
+project:
+  name: person_001_tg_baseline
+  method: TalkingGaussian official baseline
+  official_repo: third_party/TalkingGaussian
+  official_commit: 9bd34f732e30cd94c0a9a087a125d2dda228e258
+
+dataset:
+  id: person_001
+  raw_video: data/raw_videos/person_001.mp4
+  normalized_video: data/person_001/person_001.mp4
+  fps: 25
+  resolution: [512, 512]
+  audio: data/person_001/audio.wav
+
+environment:
+  conda_env: talking_gaussian
+  python: 3.7.13
+  pytorch: 1.12.1
+  cuda: 11.3
+
+commands:
+  setup_env: bash scripts/00_setup_env.sh
+  prepare_models: bash scripts/02_prepare_models.sh
+  preprocess: bash scripts/04_preprocess_video.sh person_001
+  train: bash scripts/05_train_baseline.sh person_001 person_001_tg_baseline 0
+  eval: bash scripts/06_eval_baseline.sh person_001 person_001_tg_baseline
+  export_asset: bash scripts/07_export_asset.sh person_001 person_001_tg_baseline
+
+status:
+  gpu_driver: blocked_currently_nvidia_smi_failed
+  bfm_2009: manual_license_download_required
+  openface: required_for_au_csv
